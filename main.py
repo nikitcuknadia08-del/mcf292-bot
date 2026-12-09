@@ -12,7 +12,7 @@ def start(message):
     keyboard.add(
         InlineKeyboardButton(
             "🚀 Перейти в канал",
-            url="https://t.me/+Eh9H2MVuXs04MzNi"
+            url="https://t.me/+FZrm0Ol9tQ1kYjEy"
         )
     )
 
